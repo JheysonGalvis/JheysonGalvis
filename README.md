@@ -1,39 +1,71 @@
-### 👋 ¡Hola! Soy Jheyson Eduardo Galvis Valencia
-
-Especialista en desarrollo de software, bases de datos y soluciones tecnológicas.
-
----
-
-### 📊 Estadísticas de GitHub
-
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&langs_count=8&theme=tokyonight" alt="Lenguajes más usados" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=%C2%A1Hola!+Soy+Jheyson+Eduardo+Galvis+Valencia;Desarrollador+de+Software+%26+Bases+de+Datos;Docente+%26+Formador+en+Tecnolog%C3%ADa;Algoritmos+%7C+Backend+%7C+Anal%C3%ADtica+de+Datos" alt="Banner animado" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&theme=tokyonight" alt="Racha de contribuciones" />
+  <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/jheysongalvis/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:tecnojheyson@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/https://github.com/JheysonGalvis">
+    <img src="https://img.shields.io/badge/Portafolio_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
 
 ---
 
-### 🛠️ Tecnologías y herramientas
+### 👨‍💻 Sobre mí
 
-[![Python](https://skillicons.dev/icons?i=python)](https://docs.python.org/3/)
-[![JavaScript](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![TypeScript](https://skillicons.dev/icons?i=ts)](https://www.typescriptlang.org/docs/)
-[![HTML5](https://skillicons.dev/icons?i=html)](https://developer.mozilla.org/docs/Web/HTML)
-[![CSS3](https://skillicons.dev/icons?i=css)](https://developer.mozilla.org/docs/Web/CSS)
-[![React](https://skillicons.dev/icons?i=react)](https://react.dev/)
-[![Django](https://skillicons.dev/icons?i=django)](https://docs.djangoproject.com/)
-[![FastAPI](https://skillicons.dev/icons?i=fastapi)](https://fastapi.tiangolo.com/)
-[![Node.js](https://skillicons.dev/icons?i=nodejs)](https://nodejs.org/docs/latest/api/)
-[![MySQL](https://skillicons.dev/icons?i=mysql)](https://dev.mysql.com/doc/)
-[![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://www.postgresql.org/docs/)
-[![MongoDB](https://skillicons.dev/icons?i=mongodb)](https://www.mongodb.com/docs/)
-[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/doc)
-[![GitHub](https://skillicons.dev/icons?i=github)](https://docs.github.com/)
-[![Docker](https://skillicons.dev/icons?i=docker)](https://docs.docker.com/)
-[![AWS](https://skillicons.dev/icons?i=aws)](https://docs.aws.amazon.com/)
-[![Azure](https://skillicons.dev/icons?i=azure)](https://learn.microsoft.com/azure/)
-[![Linux](https://skillicons.dev/icons?i=linux)](https://www.kernel.org/doc/html/latest/)
+Profesional en ingeniería y tecnología con experiencia en **desarrollo de software, diseño y gestión de bases de datos, programación avanzada y formación técnica**. Apasionado por construir soluciones escalables, optimizar flujos de datos y compartir conocimiento en entornos académicos y tecnológicos.
+
+* 🗄️ **Especialidad:** Implementación y gestión de bases de datos relacionales y NoSQL, arquitectura Backend y lógica algorítmica.
+* 🎓 **Experiencia académica y técnica:** Formador e instructor en programas de desarrollo de software, bases de datos, algoritmos y habilidades digitales.
+* 🚀 **Enfoque actual:** Desarrollo web moderno, analítica de datos e integración de soluciones con Inteligencia Artificial.
+
+---
+
+### 🛠️ Stack Tecnológico (clic para ir a la documentación oficial)
+
+**Lenguajes y Backend**
+<p>
+  <a href="https://docs.python.org/3/"><img src="https://skillicons.dev/icons?i=python" alt="Python" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" /></a>
+  <a href="https://www.typescriptlang.org/docs/"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" /></a>
+  <a href="https://docs.djangoproject.com/"><img src="https://skillicons.dev/icons?i=django" alt="Django" /></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" /></a>
+  <a href="https://nodejs.org/docs/latest/api/"><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" /></a>
+</p>
+
+**Frontend**
+<p>
+  <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" alt="HTML5" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" alt="CSS3" /></a>
+  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" alt="React" /></a>
+</p>
+
+**Bases de Datos**
+<p>
+  <a href="https://dev.mysql.com/doc/"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" /></a>
+  <a href="https://www.postgresql.org/docs/"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" /></a>
+  <a href="https://www.mongodb.com/docs/"><img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" /></a>
+</p>
+
+**Cloud, DevOps y Herramientas**
+<p>
+  <a href="https://git-scm.com/doc"><img src="https://skillicons.dev/icons?i=git" alt="Git" /></a>
+  <a href="https://docs.github.com/"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
+  <a href="https://docs.docker.com/"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" /></a>
+  <a href="https://docs.aws.amazon.com/"><img src="https://skillicons.dev/icons?i=aws" alt="AWS" /></a>
+  <a href="https://learn.microsoft.com/azure/"><img src="https://skillicons.dev/icons?i=azure" alt="Azure" /></a>
+  <a href="https://www.kernel.org/doc/html/latest/"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" /></a>
+</p>
+
+---
+
+### 📈 Actividad en GitHub
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&theme=tokyo-night&hide_border=true" alt="Gráfico de actividad" />
+</p>
