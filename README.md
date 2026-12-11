@@ -66,9 +66,3 @@ Doctor en Ciencias de la Educación, Magíster en Gestión de Tecnologías de la
 </p>
 
 ---
-
-### 📈 Actividad en GitHub
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JheysonGalvis&theme=tokyo-night&hide_border=true" alt="Gráfico de actividad" />
-</p>
