@@ -24,7 +24,7 @@
 Doctor en Ciencias de la Educación, Magíster en Gestión de Tecnologías de la Información y Tecnólogo en Informática e Implementación y Gestión de Bases de Datos. Profesional en ingeniería y tecnología con experiencia en desarrollo de software, diseño y gestión de bases de datos, programación avanzada y formación técnica. Enfocado en construir soluciones escalables, estructurar datos de forma eficiente y acompañar procesos de aprendizaje en entornos académicos y tecnológicos.
 
 * 🗄️ **Especialidad:** Implementación y gestión de bases de datos relacionales y NoSQL, desarrollo Backend y lógica algorítmica.
-* 🎓 **Experiencia académica y técnica:** Instructor y docente en programas de bases de datos, programación avanzada, algoritmos y formación digital.
+* 🎓 **Experiencia académica y técnica:** Instructor y docente en programas de bases de datos, programación avanzada, algoritmos y formación digital. Ejecutor técnico y mentor de Talento Tech en Inteligencia artificial, análisis de datos y programación avanzada.
 * 🚀 **Enfoque actual:** Desarrollo web moderno, analítica de datos y aplicación práctica de Inteligencia Artificial.
 
 ---
